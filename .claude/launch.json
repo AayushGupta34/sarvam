@@ -4,7 +4,7 @@
     {
       "name": "ems-frontend",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "ems-vision-sarvam-kivi/frontend", "run", "dev"],
+      "runtimeArgs": ["--prefix", "web", "run", "dev"],
       "port": 3000
     }
   ]
