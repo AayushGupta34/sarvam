@@ -1,3 +1,15 @@
 .env
-__pycache__/
 .venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+*.db
+data/uploads/
+tools/datasets/raw/
+tools/datasets/synthetic_yolo/
+runs/
+*.pt
+!weights/pcb_yolo11n.pt
